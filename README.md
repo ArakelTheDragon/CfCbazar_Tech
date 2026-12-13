@@ -92,5 +92,5 @@ This is primarily a personal library, but suggestions, ideas, or discussions are
 
 ## 📜 **License**
 
-Unless otherwise stated inside a project folder, assume the code is open for learning, modification, and experimentation.  
+Unless otherwise stated inside a project folder, assume the code is open for learning, modification, and experimentation. MIT License.
 Art assets (toons) remain © their creator.
